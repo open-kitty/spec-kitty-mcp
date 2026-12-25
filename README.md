@@ -1,5 +1,27 @@
 # spec-kitty-mcp
 
+> [!IMPORTANT]
+> **No longer maintained: kept as a historical record.**
+> `spec-kitty-mcp` is not part of the maintained Open Kitty portfolio and receives
+> no fixes, releases or support. Issues and pull requests are no longer reviewed.
+> It is kept, read-only, for the lessons it holds: an MCP adapter that stays a thin
+> client of a versioned host contract, argv-safe process calls, and keeping
+> policy, audit and correlation information intact across the boundary.
+> Its licence is unchanged, and the
+> [v0.2.0 release](https://github.com/open-kitty/spec-kitty-mcp/releases/tag/v0.2.0)
+> stays available as it is.
+>
+> **It will stop working with current Spec Kitty.** The server drives
+> `spec-kitty orchestrator-api`, which Spec Kitty Core is withdrawing
+> ([open-kitty/spec-kitty#8569](https://github.com/open-kitty/spec-kitty/issues/8569)).
+> There is no maintained MCP server for Spec Kitty and no replacement write
+> interface; use Spec Kitty's ordinary commands. Open Kitty will reconsider MCP
+> only if real usage shows a need.
+>
+> **Credit.** `spec-kitty-mcp` was designed and written by Lynn Cole
+> ([@LynnColeArt](https://github.com/LynnColeArt)), the author of every commit in
+> its history. Thank you.
+
 A standalone Model Context Protocol (MCP) server for driving
 [Spec Kitty](https://github.com/Priivacy-ai/spec-kitty) through its supported
 `orchestrator-api` contract.
